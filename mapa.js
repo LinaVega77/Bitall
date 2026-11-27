@@ -2,7 +2,7 @@
  * 1. Clave de navegador configurada; restringir HTTP referrers en Google Cloud.
  * 2. Restringe la clave por HTTP referrers y por Maps JavaScript API.
  * 3. Si tienes un Map ID, escribe su identificador en CONFIG.mapId.
- * La clave del navegador es pública: las restricciones se aplican en Cloud Console.
+ * La clave del navegador es pública: las restricciones se aplican en Cloud Console. 
  */
 (() => {
   'use strict';
